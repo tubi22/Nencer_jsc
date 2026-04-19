@@ -118,6 +118,7 @@ class ReceiptController extends Controller
         $receipt = Receipt::find($id);
         $receipt->status = $param['status'];
         $receipt->update();
+        //Sau khi update se back lai
         return redirect()->back();
     }
 
